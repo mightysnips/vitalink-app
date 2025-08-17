@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "762255474024",
+    "project_id": "vitalink-app-b5a95",
+    "storage_bucket": "vitalink-app-b5a95.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:762255474024:android:5ac75f1deeb297e36c6add",
+        "android_client_info": {
+          "package_name": "com.example.vitalink"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDcAdlyHUCWesd7afqba_I29B4lNcr5-0c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
